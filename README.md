@@ -25,7 +25,33 @@ El objetivo es facilitar a los socios la consulta de actividades y horarios, as�
 
 ## Estado del proyecto
 
-Actualmente, PowerGym se encuentra en fase de planificación. Se han realizado el análisis inicial y el diseño de la propuesta, pero todavía no se ha comenzado el desarrollo de la aplicación.
+Actualmente, PowerGym se encuentra en la fase F5B
+de desarrollo del proyecto intermodular.
+
+### Funcionalidades implementadas
+
+- Maquetación responsive con HTML, CSS y Bootstrap.
+- Calendario dinámico desarrollado en JavaScript.
+- Navegación entre meses y años.
+- Cálculo de disponibilidad mediante datos de prueba.
+- Representación visual de los estados de disponibilidad.
+- Selección de fechas y franjas horarias.
+- Gestión de eventos mediante delegación.
+- Validación del formulario de reserva.
+- Confirmación dinámica de la reserva.
+- Funcionamiento sin conexión a Internet ni servidor local.
+
+### Versión actual
+
+El código correspondiente a la fase F5B se encuentra
+en la carpeta [PowerGym_F5B](./PowerGym_F5B).
+
+Para ejecutar la aplicación, abre el archivo
+index.html directamente en el navegador.
+
+Actualmente se utilizan datos simulados.
+La conexión con el servidor y la base de datos
+se realizará en la Fase 6.
 
 ## Documentación
 
