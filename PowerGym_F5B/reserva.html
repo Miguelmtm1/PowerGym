@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PowerGym | Reserva</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <header>
+        <nav class="navbar bg-white border-bottom py-3">
+            <div class="container-fluid px-4 px-lg-5">
+
+                <div class="row align-items-center w-100 g-3">
+
+                    <!-- ENLACES DE NAVEGACIÓN -->
+
+                    <div class="col-12 col-lg-5 order-2 order-lg-1">
+
+                        <ul class="nav justify-content-center justify-content-lg-start">
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Inicio</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="clases.html">Clases y horarios</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active fw-semibold" aria-current="page"
+                                    href="reserva.html">Reservar</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- LOGOTIPO -->
+
+                    <div class="col-12 col-lg-2 order-1 order-lg-2 text-center">
+
+                        <a class="navbar-brand m-0" href="index.html">
+                            <img src="img/logo.png" alt="Logotipo PowerGym" class="logo">
+                        </a>
+
+                    </div>
+
+                    <!-- BOTÓN INICIO DE SESIÓN -->
+
+                    <div class="col-12 col-lg-5 order-3 text-center text-lg-end">
+
+                        <button class="btn btn-primary" type="button" disabled>
+                            Iniciar sesión
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+
+    <main>
+
+        <!-- CABECERA DE RESERVA -->
+
+        <section class="seccion-oscura py-5">
+
+            <div class="container">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-12 col-lg-7 text-center text-lg-start">
+
+                        <h1 class="mb-4">Reserva tu clase</h1>
+
+                        <p class="text-white fs-5 mb-0">
+                            Organiza tu entrenamiento y asegura tu plaza
+                            en la actividad que más te guste.
+                        </p>
+
+                    </div>
+
+                    <div class="col-12 col-lg-5 text-center">
+
+                        <img src="img/spinning.png" alt="Bicicletas de spinning" class="img-fluid imagen-reserva">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MIGAS DE PAN -->
+
+        <div class="container pt-4">
+
+            <nav aria-label="Migas de pan">
+
+                <ol class="breadcrumb mb-0">
+
+                    <li class="breadcrumb-item">
+                        <a href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="breadcrumb-item">
+                        <a href="clases.html">Clases y horarios</a>
+                    </li>
+
+                    <li class="breadcrumb-item active" aria-current="page">
+                        Reserva
+                    </li>
+
+                </ol>
+
+            </nav>
+
+        </div>
+
+
+        <!-- SECCIÓN DE RESERVA -->
+
+        <section class="py-5">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <h2>Planifica tu entrenamiento</h2>
+
+                    <p class="mb-0">
+                        Selecciona tu actividad, horario y fecha.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- FORMULARIO DE RESERVA -->
+
+                    <div class="col-12 col-lg-6">
+
+                        <article class="card h-100 shadow-sm">
+
+                            <div class="card-body p-4">
+
+                                <h3 class="card-title mb-4">
+
+                                    <i class="bi bi-calendar-check
+                                    text-primary me-2" aria-hidden="true"></i>
+
+                                    Datos de la reserva
+
+                                </h3>
+
+                                <form action="confirmacion.html" method="get">
+
+                                    <!-- ACTIVIDAD Y HORARIO -->
+
+                                    <div class="mb-4">
+
+                                        <label for="actividad" class="form-label">
+
+                                            Actividad y horario
+
+                                        </label>
+
+                                        <select class="form-select" id="actividad" name="actividad" required disabled>
+
+                                            <option value="" selected disabled>
+                                                Selecciona primero una fecha
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+
+                                    <!-- FECHA DE RESERVA -->
+
+                                    <div class="mb-4">
+
+                                        <label for="fecha" class="form-label">
+
+                                            Fecha de reserva
+
+                                        </label>
+
+                                        <input type="date" class="form-control" id="fecha" name="fecha" required
+                                            readonly>
+
+                                    </div>
+
+
+                                    <!-- INFORMACIÓN DE LA RESERVA -->
+
+                                    <div class="alert alert-light border mb-4">
+
+                                        <p class="mb-2">
+
+                                            <i class="bi bi-person me-2" aria-hidden="true"></i>
+
+                                            <strong>Plazas a reservar:</strong> 1
+
+                                        </p>
+
+                                        <p class="small text-muted mb-0">
+
+                                            <i class="bi bi-info-circle me-1" aria-hidden="true"></i>
+
+                                            Selecciona una fecha en el calendario y elige uno de los horarios
+                                            disponibles.
+
+                                        </p>
+
+                                    </div>
+
+
+                                    <!-- BOTÓN DE CONFIRMACIÓN -->
+
+                                    <button type="submit" class="btn btn-primary w-100">
+
+                                        <i class="bi bi-calendar-check me-2" aria-hidden="true"></i>
+
+                                        Confirmar reserva
+
+                                    </button>
+
+                                </form>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- FUTURO CALENDARIO -->
+
+                    <div class="col-12 col-lg-6">
+
+                        <article class="card h-100 shadow-sm">
+
+                            <div class="card-body p-4 d-flex flex-column">
+
+                                <h3 class="card-title mb-4">
+
+                                    <i class="bi bi-calendar3
+                                    text-primary me-2" aria-hidden="true"></i>
+
+                                    Calendario de disponibilidad
+
+                                </h3>
+
+                                <!-- CALENDARIO DE DISPONIBILIDAD -->
+                                <div class="calendario-reserva">
+
+                                    <h4 class="text-center mb-3">Calendario de clases</h4>
+
+                                    <!-- Tabla del calendario -->
+                                    <div class="table-responsive">
+
+                                        <table class="table table-bordered text-center" id="calendario">
+
+                                            <thead>
+
+                                                <!-- Navegación entre meses -->
+                                                <tr>
+                                                    <th>
+                                                        <button type="button" id="mes-anterior"
+                                                            class="btn btn-outline-primary btn-sm"
+                                                            aria-label="Mes anterior">
+                                                            <i class="bi bi-chevron-left"></i>
+                                                        </button>
+                                                    </th>
+
+                                                    <th colspan="5">
+                                                        <div class="d-flex gap-2 justify-content-center">
+
+                                                            <select id="mes" class="form-select form-select-sm"
+                                                                aria-label="Seleccionar mes">
+                                                            </select>
+
+                                                            <select id="anio" class="form-select form-select-sm"
+                                                                aria-label="Seleccionar año">
+                                                            </select>
+
+                                                        </div>
+                                                    </th>
+
+                                                    <th>
+                                                        <button type="button" id="mes-siguiente"
+                                                            class="btn btn-outline-primary btn-sm"
+                                                            aria-label="Mes siguiente">
+                                                            <i class="bi bi-chevron-right"></i>
+                                                        </button>
+                                                    </th>
+                                                </tr>
+
+                                                <!-- Días de la semana -->
+                                                <tr>
+                                                    <th scope="col">L</th>
+                                                    <th scope="col">M</th>
+                                                    <th scope="col">X</th>
+                                                    <th scope="col">J</th>
+                                                    <th scope="col">V</th>
+                                                    <th scope="col">S</th>
+                                                    <th scope="col">D</th>
+                                                </tr>
+
+                                            </thead>
+
+                                            <!-- Días generados mediante JavaScript -->
+                                            <tbody id="dias-calendario">
+                                            </tbody>
+
+                                        </table>
+
+                                    </div>
+
+                                    <!-- Leyenda de disponibilidad -->
+                                    <div class="leyenda-calendario">
+
+                                        <span class="estado-disponible">
+                                            ✓ Disponible
+                                        </span>
+
+                                        <span class="estado-parcial">
+                                            ! Parcialmente ocupado
+                                        </span>
+
+                                        <span class="estado-completo">
+                                            × Completo
+                                        </span>
+
+                                        <span class="estado-no-disponible">
+                                            — No disponible
+                                        </span>
+
+                                    </div>
+
+                                    <!-- Información de la fecha seleccionada -->
+                                    <div id="informacion-fecha" class="mt-3" aria-live="polite">
+
+                                        Selecciona una fecha para consultar los horarios.
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VOLVER A LAS CLASES -->
+
+                <div class="text-center mt-5">
+
+                    <a href="clases.html" class="btn btn-outline-primary">
+
+                        <i class="bi bi-arrow-left me-2" aria-hidden="true"></i>
+
+                        Volver a clases y horarios
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer-powergym py-5" id="contacto">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- LOGOTIPO -->
+
+                <div class="col-12 col-md-4">
+
+                    <a href="index.html">
+                        <img src="img/logo.png" alt="Logotipo PowerGym" class="logo-footer mb-3">
+                    </a>
+
+                    <p>Tu gimnasio, tus clases, tu ritmo.</p>
+
+                </div>
+
+                <!-- PRIVACIDAD -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Privacidad</h3>
+
+                    <ul class="list-unstyled">
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- REDES SOCIALES -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Síguenos</h3>
+
+                    <ul class="list-unstyled">
+
+                        <li>
+                            <a href="https://www.facebook.com/">
+                                <i class="bi bi-facebook me-2"></i>Facebook
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.instagram.com/">
+                                <i class="bi bi-instagram me-2"></i>Instagram
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://x.com/">
+                                <i class="bi bi-twitter-x me-2"></i>Twitter
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Información</h3>
+
+                    <ul class="list-unstyled">
+                        <li><a href="#">Asistencia</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="#">Empleo</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- NOSOTROS -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Nosotros</h3>
+
+                    <ul class="list-unstyled">
+                        <li><a href="#">Historia</a></li>
+                        <li><a href="#">Personal</a></li>
+                        <li><a href="#">Premios</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <hr class="my-4">
+
+            <p class="text-center mb-0">
+                &copy; 2026 PowerGym. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+    <!-- Archivos JavaScript del calendario -->
+    <script src="js/datos-prueba.js"></script>
+    <script src="js/calendario.js"></script>
+    <script src="js/delegacion_eventos.js"></script>
+
+</body>
+
+</html>

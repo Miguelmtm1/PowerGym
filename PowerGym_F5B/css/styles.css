@@ -1,0 +1,617 @@
+/* =========================================
+   1. FUENTE PRINCIPAL
+   ========================================= */
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* =========================================
+   2. PALETA DE COLORES
+   ========================================= */
+
+:root {
+    --color-primario: #FDE147;
+    --color-oscuro: #111827;
+    --color-exito: #22C55E;
+    --color-fondo: #FBFAFC;
+    --color-acento: #2563EB;
+    --color-hover: #B3AFE8;
+    --color-texto-secundario: #4B5563;
+    --color-borde: #D1D5DB;
+    --color-fondo-secundario: #F3F4F6;
+}
+
+
+/* =========================================
+   3. ESTILOS GENERALES
+   ========================================= */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-oscuro);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   4. TIPOGRAFÍA
+   ========================================= */
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    text-wrap: balance;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 600;
+}
+
+h3 {
+    font-size: clamp(1.125rem, 2vw, 1.5rem);
+    font-weight: 500;
+}
+
+small,
+.small {
+    font-size: 0.75rem;
+}
+
+
+/* =========================================
+   5. MENÚ DE NAVEGACIÓN
+   ========================================= */
+
+.navbar .nav-link {
+    color: var(--color-oscuro);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: var(--color-acento);
+}
+
+.navbar .nav-link.active {
+    color: var(--color-acento);
+    font-weight: 600;
+}
+
+.logo {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   6. BOTONES
+   ========================================= */
+
+.btn {
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 10px 24px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+/* Botón principal */
+
+.btn-primary {
+    --bs-btn-bg: var(--color-acento);
+    --bs-btn-border-color: var(--color-acento);
+
+    --bs-btn-hover-bg: var(--color-hover);
+    --bs-btn-hover-border-color: var(--color-hover);
+    --bs-btn-hover-color: var(--color-oscuro);
+
+    --bs-btn-active-bg: #1D4ED8;
+    --bs-btn-active-border-color: #1D4ED8;
+}
+
+/* Botón secundario azul */
+
+.btn-outline-primary {
+    --bs-btn-color: var(--color-acento);
+    --bs-btn-border-color: var(--color-acento);
+
+    --bs-btn-hover-bg: var(--color-acento);
+    --bs-btn-hover-border-color: var(--color-acento);
+    --bs-btn-hover-color: #FFFFFF;
+}
+
+/* Botón secundario amarillo */
+
+.btn-outline-warning {
+    --bs-btn-color: var(--color-primario);
+    --bs-btn-border-color: var(--color-primario);
+
+    --bs-btn-hover-bg: var(--color-primario);
+    --bs-btn-hover-color: var(--color-oscuro);
+    --bs-btn-hover-border-color: var(--color-primario);
+}
+
+/* Botones desactivados */
+
+.btn:disabled {
+    background-color: #6B7280;
+    border-color: #6B7280;
+    color: #FFFFFF;
+    opacity: 1;
+}
+
+
+/* =========================================
+   7. SECCIONES OSCURAS
+   ========================================= */
+
+.seccion-oscura {
+    background-color: var(--color-oscuro);
+    color: var(--color-primario);
+}
+
+
+/* =========================================
+   8. IMÁGENES
+   ========================================= */
+
+.imagen-principal {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.imagen-clase {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 3px solid var(--color-acento);
+}
+
+
+.imagen-reserva {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 3px solid var(--color-acento);
+}
+
+
+/* IMÁGENES DE LAS VENTAJAS DE INICIO */
+
+.imagen-ventaja {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 3px solid var(--color-acento);
+}
+
+
+/* =========================================
+   9. TARJETAS
+   ========================================= */
+
+.card {
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.card-text {
+    color: var(--color-texto-secundario);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+
+/* =========================================
+   10. CARRUSEL DE ACTIVIDADES
+   ========================================= */
+
+.carousel-powergym {
+    max-width: 500px;
+}
+
+.carousel-powergym input {
+    position: absolute;
+    opacity: 0;
+}
+
+.carousel-powergym .carousel-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 3px solid var(--color-acento);
+}
+
+/* Mostrar la actividad seleccionada */
+
+#slide1:checked ~ .carousel-inner .diapositiva-1,
+#slide2:checked ~ .carousel-inner .diapositiva-2,
+#slide3:checked ~ .carousel-inner .diapositiva-3 {
+    display: block;
+}
+
+/* Título de la actividad */
+
+.carousel-powergym .carousel-caption {
+    background-color: rgba(17, 24, 39, 0.85);
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.carousel-powergym .carousel-caption h3 {
+    color: var(--color-primario);
+    margin: 0;
+}
+
+/* Botón activo */
+
+#slide1:checked ~ div label[for="slide1"],
+#slide2:checked ~ div label[for="slide2"],
+#slide3:checked ~ div label[for="slide3"] {
+    background-color: var(--color-oscuro);
+    color: var(--color-primario);
+    border-color: var(--color-oscuro);
+}
+
+/* Accesibilidad mediante teclado */
+
+#slide1:focus-visible ~ div label[for="slide1"],
+#slide2:focus-visible ~ div label[for="slide2"],
+#slide3:focus-visible ~ div label[for="slide3"] {
+    outline: 2px solid var(--color-acento);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   11. PAGINACIÓN
+   ========================================= */
+
+.pagination {
+    --bs-pagination-color: var(--color-acento);
+    --bs-pagination-active-bg: var(--color-acento);
+    --bs-pagination-active-border-color: var(--color-acento);
+    --bs-pagination-hover-color: var(--color-oscuro);
+    --bs-pagination-hover-bg: var(--color-hover);
+}
+
+.page-link {
+    padding: 10px 16px;
+}
+
+
+/* =========================================
+   12. MIGAS DE PAN
+   ========================================= */
+
+.breadcrumb {
+    font-size: 0.875rem;
+}
+
+.breadcrumb a {
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   13. FORMULARIO DE RESERVA
+   ========================================= */
+
+.form-label {
+    font-weight: 500;
+}
+
+.form-control,
+.form-select {
+    min-height: 44px;
+    border-color: var(--color-borde);
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-acento);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+
+/* =========================================
+   14. CALENDARIO DE RESERVAS
+   ========================================= */
+
+.calendario-reserva {
+    min-height: 300px;
+    padding: 24px;
+    background-color: var(--color-fondo-secundario);
+    border: 2px dashed var(--color-borde);
+    border-radius: 8px;
+}
+
+.calendario-reserva i {
+    color: var(--color-acento);
+}
+
+
+/* =========================================
+   15. CONFIRMACIÓN DE RESERVA
+   ========================================= */
+
+.icono-confirmacion {
+    font-size: 80px;
+    color: var(--color-exito);
+}
+
+.resumen-reserva {
+    padding: 10px;
+}
+
+.resumen-reserva p {
+    margin-bottom: 0;
+}
+
+.resumen-reserva i {
+    color: var(--color-acento);
+}
+
+.resumen-reserva hr {
+    border-color: var(--color-borde);
+    margin: 16px 0;
+}
+
+.alert-success {
+    background-color: var(--color-exito);
+    color: var(--color-oscuro);
+    border-color: var(--color-exito);
+}
+
+
+/* =========================================
+   16. PIE DE PÁGINA
+   ========================================= */
+
+.footer-powergym {
+    background-color: var(--color-fondo-secundario);
+    border-top: 1px solid var(--color-borde);
+    font-size: 0.875rem;
+}
+
+.logo-footer {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+.footer-powergym h3 {
+    color: #15803D;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.footer-powergym a {
+    color: var(--color-oscuro);
+    text-decoration: none;
+}
+
+.footer-powergym a:hover {
+    color: var(--color-acento);
+    text-decoration: underline;
+}
+
+.footer-powergym li {
+    margin-bottom: 10px;
+}
+
+.footer-powergym .bi {
+    font-size: 1rem;
+}
+
+
+/* =========================================
+   17. DISEÑO RESPONSIVE
+   ========================================= */
+
+@media (max-width: 575.98px) {
+
+    .logo {
+        width: 160px;
+    }
+
+    .navbar .nav-link {
+        font-size: 0.875rem;
+        padding: 8px;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .carousel-powergym label {
+        font-size: 0.875rem;
+        padding: 8px 12px;
+    }
+
+    .calendario-reserva {
+        min-height: 240px;
+        padding: 16px;
+    }
+
+    .icono-confirmacion {
+        font-size: 64px;
+    }
+
+    .page-link {
+        padding: 8px 12px;
+    }
+
+}
+
+
+.texto-centrado {
+    text-align: center;
+}
+
+/* ==================================================
+   F5B - CALENDARIO DE DISPONIBILIDAD
+   ================================================== */
+
+/* Contenedor del calendario */
+.calendario-reserva {
+    padding: 16px;
+    background-color: var(--color-fondo-secundario);
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+}
+
+/* Tabla del calendario */
+#calendario {
+    table-layout: fixed;
+    width: 100%;
+    vertical-align: middle;
+}
+
+/* Flechas de navegación */
+#calendario .btn {
+    padding: 8px;
+    width: 100%;
+}
+
+/* Celdas de los días */
+#calendario tbody td {
+    height: 55px;
+    padding: 6px 2px;
+    vertical-align: middle;
+}
+
+/* Número y símbolo del día */
+.numero-dia {
+    display: block;
+    font-weight: 600;
+}
+
+.simbolo-estado {
+    display: block;
+    font-size: 12px;
+}
+
+/* Estados de disponibilidad */
+.estado-disponible {
+    --bs-table-bg: #DCFCE7;
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+.estado-parcial {
+    --bs-table-bg: #FDE147;
+    background-color: #FDE147;
+    color: #111827;
+}
+
+.estado-completo {
+    --bs-table-bg: #FEE2E2;
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+.estado-no-disponible {
+    --bs-table-bg: #E5E7EB;
+    background-color: #E5E7EB;
+    color: #4B5563;
+}
+
+/* Identificar el día actual */
+#calendario .dia-actual {
+    outline: 2px solid #2563EB;
+    outline-offset: -2px;
+}
+
+/* Leyenda del calendario */
+.leyenda-calendario {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.leyenda-calendario span {
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Adaptación a dispositivos móviles */
+@media (max-width: 575.98px) {
+
+    .calendario-reserva {
+        padding: 8px;
+    }
+
+    #calendario tbody td {
+        height: 45px;
+        font-size: 13px;
+    }
+
+    #calendario thead th {
+        padding: 4px;
+    }
+
+    #calendario select {
+        font-size: 12px;
+    }
+}
+
+/* Día seleccionado */
+#calendario .dia-seleccionado {
+    --bs-table-bg: var(--color-acento);
+    --bs-table-color: #FFFFFF;
+    background-color: var(--color-acento);
+    color: #FFFFFF;
+}
+
+/* Cursor de los días seleccionables */
+#calendario td.estado-disponible,
+#calendario td.estado-parcial {
+    cursor: pointer;
+}
+
+/* Cursor de los días no seleccionables */
+#calendario td.estado-completo,
+#calendario td.estado-no-disponible {
+    cursor: not-allowed;
+}
+
+/* Resaltado de los días reservables */
+#calendario .dia-resaltado:not(.dia-seleccionado) {
+    --bs-table-bg: #B3AFE8;
+    background-color: #B3AFE8;
+    color: #111827;
+}

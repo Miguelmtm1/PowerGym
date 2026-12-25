@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PowerGym | Reserva confirmada</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <header>
+        <nav class="navbar bg-white border-bottom py-3">
+
+            <div class="container-fluid px-4 px-lg-5">
+
+                <div class="row align-items-center w-100 g-3">
+
+                    <div class="col-12 col-lg-5 order-2 order-lg-1">
+
+                        <ul class="nav justify-content-center justify-content-lg-start">
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Inicio</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="clases.html">Clases y horarios</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active fw-semibold" href="reserva.html">Reservar</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- LOGOTIPO -->
+
+                    <div class="col-12 col-lg-2 order-1 order-lg-2 text-center">
+
+                        <a class="navbar-brand m-0" href="index.html">
+                            <img src="img/logo.png" alt="Logotipo PowerGym" class="logo">
+                        </a>
+
+                    </div>
+
+                    <!-- INICIO DE SESIÓN -->
+
+                    <div class="col-12 col-lg-5 order-3 text-center text-lg-end">
+
+                        <button class="btn btn-primary" type="button" disabled>
+                            Iniciar sesión
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- CABECERA DE CONFIRMACIÓN -->
+
+        <section class="seccion-oscura py-5">
+
+            <div class="container">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-12 col-lg-7 text-center text-lg-start">
+
+                        <h1 class="mb-4">
+                            ¡Todo listo para entrenar!
+                        </h1>
+
+                        <p class="text-white fs-5 mb-0">
+                            Estás un paso más cerca de alcanzar tus objetivos.
+                            Prepárate para disfrutar de tu próxima clase.
+                        </p>
+
+                    </div>
+
+                    <div class="col-12 col-lg-5 text-center">
+
+                        <img src="img/spinning.png" alt="Bicicletas de spinning" class="img-fluid imagen-reserva">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MIGAS DE PAN -->
+
+        <div class="container pt-4">
+
+            <nav aria-label="Migas de pan">
+
+                <ol class="breadcrumb">
+
+                    <li class="breadcrumb-item">
+                        <a href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="breadcrumb-item">
+                        <a href="clases.html">Clases y horarios</a>
+                    </li>
+
+                    <li class="breadcrumb-item">
+                        <a href="reserva.html">Reserva</a>
+                    </li>
+
+                    <li class="breadcrumb-item active" aria-current="page">
+                        Confirmación
+                    </li>
+
+                </ol>
+
+            </nav>
+
+        </div>
+
+        <!-- CONFIRMACIÓN DE RESERVA -->
+
+        <section class="pt-4 pb-5">
+
+            <div class="container">
+
+                <div class="text-center mb-4">
+
+                    <i class="bi bi-check-circle-fill icono-confirmacion" aria-hidden="true"></i>
+
+                    <h2 class="mt-3 mb-2">
+                        ¡Tu reserva está confirmada!
+                    </h2>
+
+                    <p class="text-muted">
+                        Consulta los detalles de tu próximo entrenamiento.
+                    </p>
+
+                </div>
+
+                <!-- TARJETA DE RESUMEN -->
+
+                <div class="row justify-content-center">
+
+                    <div class="col-12 col-md-8 col-lg-6">
+
+                        <article class="card shadow-sm">
+
+                            <div class="card-body">
+
+                                <h3 class="card-title mb-4">
+
+                                    <i class="bi bi-calendar-check text-primary me-2" aria-hidden="true"></i>
+
+                                    Resumen de la reserva
+
+                                </h3>
+
+                                <div class="resumen-reserva">
+
+                                    <p class="d-flex justify-content-between
+                                        align-items-center flex-wrap gap-2">
+
+                                        <span>
+                                            <i class="bi bi-bicycle me-2"></i>
+                                            <strong>Actividad:</strong>
+                                        </span>
+
+                                        <span id="resumen-actividad"></span>
+
+                                    </p>
+
+                                    <hr>
+
+                                    <p class="d-flex justify-content-between
+                                        align-items-center flex-wrap gap-2">
+
+                                        <span>
+                                            <i class="bi bi-calendar3 me-2"></i>
+                                            <strong>Día:</strong>
+                                        </span>
+
+                                        <span id="resumen-dia"></span>
+
+                                    </p>
+
+                                    <hr>
+
+                                    <p class="d-flex justify-content-between
+                                        align-items-center flex-wrap gap-2">
+
+                                        <span>
+                                            <i class="bi bi-clock me-2"></i>
+                                            <strong>Horario:</strong>
+                                        </span>
+
+                                        <span id="resumen-horario"></span>
+
+                                    </p>
+
+                                    <hr>
+
+                                    <p class="d-flex justify-content-between
+                                        align-items-center flex-wrap gap-2">
+
+                                        <span>
+                                            <i class="bi bi-person-check me-2"></i>
+                                            <strong>Plazas reservadas:</strong>
+                                        </span>
+
+                                        <span>1</span>
+
+                                    </p>
+
+                                </div>
+
+                                <!-- ESTADO DE LA RESERVA -->
+
+                                <div class="alert alert-success text-center
+                                    fw-semibold mt-4 mb-3">
+
+                                    <i class="bi bi-check-circle me-2"></i>
+                                    Plaza confirmada
+
+                                </div>
+
+                                <!-- AVISO DEL PROTOTIPO -->
+
+                                <p class="small text-muted text-center mb-0">
+
+                                    <i class="bi bi-info-circle me-1"></i>
+
+                                    Confirmación de ejemplo.
+                                    Los datos de la reserva son simulados.
+
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- BOTONES DE NAVEGACIÓN -->
+
+                <div class="d-flex flex-column flex-sm-row
+                    justify-content-center gap-3 mt-4">
+
+                    <a href="index.html" class="btn btn-outline-primary">
+
+                        <i class="bi bi-house me-2"></i>
+                        Volver a Inicio
+
+                    </a>
+
+                    <a href="clases.html" class="btn btn-primary">
+
+                        Consultar otras clases
+                        <i class="bi bi-arrow-right ms-2"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer-powergym py-5" id="contacto">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- LOGOTIPO -->
+
+                <div class="col-12 col-md-4">
+
+                    <a href="index.html">
+                        <img src="img/logo.png" alt="Logotipo PowerGym" class="logo-footer mb-3">
+                    </a>
+
+                    <p>Tu gimnasio, tus clases, tu ritmo.</p>
+
+                </div>
+
+                <!-- PRIVACIDAD -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Privacidad</h3>
+
+                    <ul class="list-unstyled">
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- REDES SOCIALES -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Síguenos</h3>
+
+                    <ul class="list-unstyled">
+
+                        <li>
+                            <a href="https://www.facebook.com/">
+                                <i class="bi bi-facebook me-2"></i>Facebook
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.instagram.com/">
+                                <i class="bi bi-instagram me-2"></i>Instagram
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://x.com/">
+                                <i class="bi bi-twitter-x me-2"></i>Twitter
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Información</h3>
+
+                    <ul class="list-unstyled">
+                        <li><a href="#">Asistencia</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="#">Empleo</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- NOSOTROS -->
+
+                <div class="col-6 col-md-2">
+
+                    <h3>Nosotros</h3>
+
+                    <ul class="list-unstyled">
+                        <li><a href="#">Historia</a></li>
+                        <li><a href="#">Personal</a></li>
+                        <li><a href="#">Premios</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <hr class="my-4">
+
+            <p class="text-center mb-0">
+                &copy; 2026 PowerGym. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/datos-prueba.js"></script>
+    <script src="js/confirmacion.js"></script>
+
+</body>
+
+</html>
